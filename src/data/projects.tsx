@@ -817,7 +817,93 @@ The project focuses on implementing modular microservices, secure API communicat
       );
     },
   },
-  { // 03. Portfolio project
+  { // 03. PosePulse project
+    id: "posepulse",
+    category: "AI-Powered Fitness Platform",
+    title: "PosePulse",
+    src: "/assets/projects-screenshots/posepulse/landing.png",
+    screenshots: [
+      "/assets/projects-screenshots/posepulse/landing.png",
+      "/assets/projects-screenshots/posepulse/exercise-library.png",
+      "/assets/projects-screenshots/posepulse/exercise-detail.png",
+      "/assets/projects-screenshots/posepulse/bicep-tracker.png",
+    ],
+    live: "https://pose-pulse.vercel.app/",
+    github: "",
+    skills: {
+      frontend: [
+        PROJECT_SKILLS.ts,
+        PROJECT_SKILLS.next,
+        PROJECT_SKILLS.react,
+        PROJECT_SKILLS.tailwind,
+        PROJECT_SKILLS.shadcn,
+      ],
+      backend: [
+        PROJECT_SKILLS.node,
+      ],
+    },
+    get content() {
+      return (
+        <div>
+          <TypographyP className="font-mono text-2xl text-center">
+            Use PosePulse.. & Just fit in the Frame!
+          </TypographyP>
+          <TypographyP className="font-mono ">
+            PosePulse is an innovative fitness platform that combines AI-powered pose detection with comprehensive workout guidance. 
+            Whether you&apos;re a fitness enthusiast or a professional, PosePulse helps you achieve your health goals with 
+            cutting-edge machine learning technology that tracks your form in real-time, ensuring maximum efficiency and safety.
+          </TypographyP>
+          <ProjectsLinks live={this.live} repo={this.github} />
+          
+          <TypographyH3 className="my-4 mt-8">Our Services</TypographyH3>
+          <p className="font-mono mb-2">
+            PosePulse offers three core services: expert-curated workout guides, AI-powered personalized diet plans, 
+            and real-time exercise tracking with machine learning models that analyze your form and count reps automatically.
+          </p>
+          <SlideShow
+            images={[
+              `${BASE_PATH}/posepulse/landing.png`,
+            ]}
+          />
+          
+          <TypographyH3 className="my-4 mt-8">Exercise Library</TypographyH3>
+          <p className="font-mono mb-2">
+            Access a comprehensive library of exercises categorized by muscle groups - Chest, Back, Legs, Shoulders, Arms, and Core. 
+            Each exercise comes with detailed instructions and visual demonstrations to help you perfect your form.
+          </p>
+          <SlideShow
+            images={[
+              `${BASE_PATH}/posepulse/exercise-library.png`,
+              `${BASE_PATH}/posepulse/exercise-detail.png`,
+            ]}
+          />
+          
+          <TypographyH3 className="my-4 mt-8">Live Exercise Tracking</TypographyH3>
+          <p className="font-mono mb-2">
+            The crown jewel of PosePulse - real-time pose detection and rep counting using advanced machine learning models. 
+            Track your bicep curls with precision, monitor your form angles, and get instant feedback on your workout performance. 
+            The system automatically counts reps for both arms, calculates workout duration, and measures reps per minute.
+          </p>
+          <SlideShow
+            images={[
+              `${BASE_PATH}/posepulse/bicep-tracker.png`,
+            ]}
+          />
+          
+          <TypographyH3 className="my-4 mt-8">Key Features</TypographyH3>
+          <ul className="font-mono mb-2 list-disc list-inside space-y-2">
+            <li>AI-powered pose detection for accurate rep counting</li>
+            <li>Real-time form analysis with angle measurements</li>
+            <li>Categorized exercise library with detailed instructions</li>
+            <li>Workout statistics tracking (duration, reps/minute)</li>
+            <li>Personalized diet and nutrition plans</li>
+            <li>Modern, intuitive user interface</li>
+          </ul>
+        </div>
+      );
+    },
+  },
+  { // 04. Portfolio project
     id: "portfolio",
     category: "Portfolio",
     title: "My Portfolio",
